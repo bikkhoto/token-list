@@ -1,0 +1,21 @@
+{
+  "chainId": 101,
+  "address": "CHXoAEvTi3FAEZMkWDJJmUSRXxYAoeco4bDMDZQJVWen",
+  "symbol": "MYXN",
+  "name": "MyXenPay",
+  "decimals": 9,
+  "logoURI": "https://myxenpay.finance/myxenpay-token-logo.png",
+  "tags": ["DeFi", "Payments", "Solana", "Utility", "Global", "MyXenPay"],
+  "extensions": {
+    "website": "https://myxenpay.finance",
+    "twitter": "https://x.com/myxenpay",
+    "telegram": "https://t.me/myxenpay",
+    "github": "https://github.com/bikkhoto/myxen-foundation",
+    "whitepaper": "https://myxenpay.finance/whitepaper.php",
+    "reddit": "https://www.reddit.com/user/MyXen_Inc/",
+    "medium": "https://medium.com/@myxeninc",
+    "instagram": "https://www.instagram.com/myxenp_inc/",
+    "facebook": "https://www.facebook.com/myxen.foundation/",
+    "description": "Global decentralized payment network for merchants, students, and developers. Built on Solana for instant and low-fee transactions."
+  }
+}
